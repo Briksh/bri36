@@ -80,7 +80,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 @keyframes run{to{background-position:0 -70px,0 0}}
 @keyframes shine{0%,30%{background-position:100% 0}70%,100%{background-position:0 0}}
 @keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-@media(min-width:900px){.hero .in{display:grid;grid-template-columns:auto 1fr;align-items:end;column-gap:40px}.n36{grid-row:1/5;font-size:min(560px,48vw)}.kick{grid-column:2}.t1,.t2{grid-column:2;font-size:clamp(60px,7.5vw,120px)}.conv{grid-column:2}}
+@media(min-width:900px){.hero{justify-content:center;padding:90px 40px 80px}.hero .in{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto auto auto;align-content:center;align-items:center;column-gap:clamp(24px,4vw,60px)}.n36{grid-column:1;grid-row:1/5;font-size:min(520px,44vw,80vh);margin:0}.kick{grid-column:2;grid-row:1;align-self:end}.t1{grid-column:2;grid-row:2}.t2{grid-column:2;grid-row:3}.t1,.t2{font-size:clamp(56px,min(7.5vw,13vh),120px)}.conv{grid-column:2;grid-row:4;align-self:start}}
 </style>
 <section class="s hero" id="kickoff" data-l="Kickoff">
   <div class="std" aria-hidden="true">
