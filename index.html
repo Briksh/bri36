@@ -76,7 +76,9 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 .hero .in{display:flex;flex-direction:column}
 .kick{font:800 14px/1 var(--c);letter-spacing:.22em;text-transform:uppercase;color:var(--g);margin-bottom:10px}
 .t1{font-size:clamp(46px,15vw,120px);color:var(--w)}
-.n36{font-family:var(--d);font-size:clamp(230px,74vw,560px);line-height:.78;letter-spacing:-.02em;margin:4px 0 -4px -.04em;color:transparent;-webkit-text-stroke:3px var(--g);background:linear-gradient(105deg,var(--r) 0 38%,#ff5a4a 46%,#fff 50%,#ff5a4a 54%,var(--rb) 62% 100%) 0 0/260% 100%;-webkit-background-clip:text;background-clip:text;animation:shine 5s ease-in-out 1.4s infinite;filter:drop-shadow(0 18px 40px #aa000088);will-change:transform}
+.n36{display:block;width:clamp(230px,74vw,560px);height:auto;margin:10px 0 6px -.04em;overflow:visible;filter:drop-shadow(0 18px 40px #aa000088);will-change:transform}
+.n36 .shg{animation:shine 4.5s ease-in-out 1.4s infinite;transform:translateX(-150px)}
+.n36 .ol{fill:none;stroke:var(--g);stroke-width:1.3;paint-order:stroke}
 .t2{font-size:clamp(44px,14.5vw,118px);color:var(--w)}
 .conv{align-self:flex-start;margin-top:18px;font:800 italic clamp(26px,8vw,52px)/1 var(--c);text-transform:uppercase;background:var(--rb);color:#fff;padding:10px 18px 9px;transform:skewX(-10deg);box-shadow:8px 8px 0 var(--g);letter-spacing:.02em}
 .conv span{display:inline-block;transform:skewX(10deg)}
@@ -88,9 +90,9 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
 @keyframes sweepR{from{transform:rotate(36deg)}to{transform:rotate(12deg)}}
 @keyframes flash{0%,92%,100%{opacity:0}94%{opacity:1}}
 @keyframes run{to{background-position:0 -70px,0 0}}
-@keyframes shine{0%,30%{background-position:100% 0}70%,100%{background-position:0 0}}
+@keyframes shine{0%,35%{transform:translateX(-150px)}75%,100%{transform:translateX(150px)}}
 @keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-@media(min-width:900px){.hero{justify-content:center;padding:90px 40px 80px}.hero .in{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto auto auto;align-content:center;align-items:center;column-gap:clamp(24px,4vw,60px)}.n36{grid-column:1;grid-row:1/5;font-size:min(520px,44vw,80vh);margin:0}.kick{grid-column:2;grid-row:1;align-self:end}.t1{grid-column:2;grid-row:2}.t2{grid-column:2;grid-row:3}.t1,.t2{font-size:clamp(56px,min(7.5vw,13vh),120px)}.conv{grid-column:2;grid-row:4;align-self:start}}
+@media(min-width:900px){.hero{justify-content:center;padding:90px 40px 80px}.hero .in{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto auto auto;align-content:center;align-items:center;column-gap:clamp(24px,4vw,60px)}.n36{grid-column:1;grid-row:1/5;width:min(520px,44vw,80vh);margin:0}.kick{grid-column:2;grid-row:1;align-self:end}.t1{grid-column:2;grid-row:2}.t2{grid-column:2;grid-row:3}.t1,.t2{font-size:clamp(56px,min(7.5vw,13vh),120px)}.conv{grid-column:2;grid-row:4;align-self:start}}
 </style>
 <section class="s hero" id="kickoff" data-l="Kickoff">
   <div class="std" aria-hidden="true">
@@ -104,7 +106,18 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opa
   <div class="in">
     <p class="kick rv" style="--dl:.1s">Cumpleaños número 36 · 20.12.2026</p>
     <h1 class="h t1 rv" style="--dl:.25s">The Bri</h1>
-    <div class="n36 rv" id="n36" style="--dl:.4s" aria-hidden="true">36</div>
+    <svg class="n36 rv" id="n36" style="--dl:.4s" viewBox="-2 -91 102 96" aria-hidden="true">
+      <defs>
+        <clipPath id="c36"><text x="0" y="0" font-family="Anton,Impact,sans-serif" font-size="100">36</text></clipPath>
+        <linearGradient id="r36" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E0140E"/><stop offset=".55" stop-color="#AA0000"/><stop offset="1" stop-color="#650000"/></linearGradient>
+        <linearGradient id="w36" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+      </defs>
+      <g clip-path="url(#c36)">
+        <rect x="-2" y="-95" width="104" height="104" fill="url(#r36)"/>
+        <g class="shg"><rect x="22" y="-110" width="44" height="140" fill="url(#w36)" transform="skewX(-18)"/></g>
+      </g>
+      <text class="ol" x="0" y="0" font-family="Anton,Impact,sans-serif" font-size="100">36</text>
+    </svg>
     <p class="h t2 rv" style="--dl:.55s">Experience</p>
     <p class="conv rv" style="--dl:.8s"><span>¡Estás convocado!</span></p>
   </div>
